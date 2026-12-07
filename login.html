@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Gravity | Portal Interno</title>
+
+    <link rel="stylesheet" href="login.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <link rel="shortcut icon"
+          href="./imagens/svgs/logo/icone.svg"
+          type="image/x-icon">
+
+
+    <!-- SISTEMA DE INTEGRAÇÃO -->
+
+    <script src="participacao.js" defer></script>
+
+    <script src="usuarios.js" defer></script>
+
+    <script src="autenticacao.js" defer></script>
+
+    <script src="login.js" defer></script>
+
+</head>
+
+<body>
+
+    <header>
+
+        <img src="./imagens/svgs/logo/completo.svg"
+             alt="Gravity"
+             class="logo">
+
+    </header>
+
+
+    <main class="container">
+
+        <section class="apresentacao">
+
+            <h1>Portal Interno<br>da Gravity</h1>
+
+            <div class="linha"></div>
+
+            <p>
+
+                Acesse sua conta e acompanhe<br>
+                as informações da empresa.
+
+            </p>
+
+        </section>
+
+
+        <section class="login">
+
+            <h2>Faça seu login</h2>
+
+            <p class="subtitulo">
+
+                Entre com seus dados para acessar o portal.
+
+            </p>
+
+
+            <form id="form-login">
+
+                <div class="campo">
+
+                    <i class="bi bi-envelope"></i>
+
+                    <input type="email"
+                           id="email"
+                           placeholder="E-mail corporativo"
+                           aria-label="E-mail corporativo"
+                           autocomplete="username"
+                           required>
+
+                </div>
+
+
+                <div class="campo">
+
+                    <i class="bi bi-lock"></i>
+
+                    <input type="password"
+                           id="senha"
+                           placeholder="Senha"
+                           aria-label="Senha"
+                           autocomplete="current-password"
+                           required>
+
+
+                    <button type="button"
+                            id="mostrar-senha"
+                            aria-label="Mostrar senha">
+
+                        <i class="bi bi-eye-slash"></i>
+
+                    </button>
+
+                </div>
+
+
+                <div class="opcoes">
+
+                    <label class="lembrar">
+
+                        <input type="checkbox"
+                               id="lembrar">
+
+                        Lembrar de mim
+
+                    </label>
+
+                    <a href="#">Esqueci minha senha</a>
+
+                </div>
+
+
+                <button type="submit"
+                        class="btn-login">
+
+                    Entrar
+
+                    <i class="bi bi-arrow-right"></i>
+
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+</body>
+
+</html>
